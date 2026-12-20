@@ -2,8 +2,9 @@
 
 A responsive weather web application built with HTML5, CSS3, and Vanilla JavaScript that fetches live meteorological data for any city worldwide using the OpenWeatherMap API.
 
-<img width="1067" height="667" alt="Screenshot 2026-12-20 233409" src="https://github.com/user-attachments/assets/e7e098f2-2a8e-4855-b1af-ade84f3f1962" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7e5b8b64-6a1e-4737-bfd2-898fe8007cb8" alt="SkyCast Main Interface" width="700" />
+</p>
 
 ## Features
 - **Live City Search:** Instant weather lookup via the search button or `Enter` key.
@@ -25,19 +26,26 @@ A responsive weather web application built with HTML5, CSS3, and Vanilla JavaScr
 
 ## Screenshots
 
-| Live City Forecast | Invalid City Handling |
-| :---: | :---: |
-| <img width="1572" height="966" alt="Screenshot 2026-12-20 233540" src="https://github.com/user-attachments/assets/63aa50fa-116c-4b26-b68e-9340fe71d67e" />
- | <img width="1588" height="873" alt="Screenshot 2026-12-20 233731" src="https://github.com/user-attachments/assets/b028607b-ddf2-4554-a434-f30597debcb3" />
- |
+<table>
+  <tr>
+    <th width="50%">Live City Forecast</th>
+    <th width="50%">Invalid City Handling</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/a51b0ea2-babb-4b07-b9cb-abbd05cb723f" alt="Live City Forecast" width="100%" />
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/5cbd22d1-c4f4-4347-8ce5-343469bbd91c" alt="Invalid City Handling" width="100%" />
+    </td>
+  </tr>
+</table>
 
-<details>
-<summary>View Mobile Responsive Layout</summary>
-<br />
+### Mobile View
+
 <p align="center">
-  <img width="493" height="917" alt="Screenshot 2026-12-20 233858" src="https://github.com/user-attachments/assets/509bd9e4-48c0-4b10-9280-2047734e2878" />
+  <img src="https://github.com/user-attachments/assets/c07d12d3-8714-4ad8-84a9-6048e8662891" alt="SkyCast Mobile View" width="280" />
 </p>
-</details>
 
 ## Project Structure
 ```text
@@ -55,7 +63,7 @@ No build tools or backend server are required.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/skycast-weather-app.git]
+   git clone [https://github.com/Priyam00001/skycast-weather-app.git](https://github.com/Priyam00001/skycast-weather-app.git)
    cd skycast-weather-app
    ```
 

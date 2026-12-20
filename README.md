@@ -57,7 +57,7 @@ No build tools or backend server are required.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Priyam00001/skycast-weather-app.git](https://github.com/Priyam00001/skycast-weather-app.git)
+   git clone https://github.com/Priyam00001/skycast-weather-app.git
    cd skycast-weather-app
    ```
 

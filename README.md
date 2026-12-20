@@ -26,23 +26,17 @@ A responsive weather web application built with HTML5, CSS3, and Vanilla JavaScr
 
 ## Screenshots
 
-<table>
-  <tr>
-    <th width="50%">Live City Forecast</th>
-    <th width="50%">Invalid City Handling</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/a51b0ea2-babb-4b07-b9cb-abbd05cb723f" alt="Live City Forecast" width="100%" />
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/5cbd22d1-c4f4-4347-8ce5-343469bbd91c" alt="Invalid City Handling" width="100%" />
-    </td>
-  </tr>
-</table>
+### Live City Forecast
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a51b0ea2-babb-4b07-b9cb-abbd05cb723f" alt="Live City Forecast" width="700" />
+</p>
+
+### Invalid City Handling
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5cbd22d1-c4f4-4347-8ce5-343469bbd91c" alt="Invalid City Handling" width="700" />
+</p>
 
 ### Mobile View
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c07d12d3-8714-4ad8-84a9-6048e8662891" alt="SkyCast Mobile View" width="280" />
 </p>

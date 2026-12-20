@@ -2,7 +2,8 @@
 
 A responsive weather web application built with HTML5, CSS3, and Vanilla JavaScript that fetches live meteorological data for any city worldwide using the OpenWeatherMap API.
 
-<!-- PASTE MAIN DESKTOP SCREENSHOT HERE IN GITHUB EDITOR -->
+<img width="1067" height="667" alt="Screenshot 2026-12-20 233409" src="https://github.com/user-attachments/assets/e7e098f2-2a8e-4855-b1af-ade84f3f1962" />
+
 
 ## Features
 - **Live City Search:** Instant weather lookup via the search button or `Enter` key.
@@ -24,15 +25,17 @@ A responsive weather web application built with HTML5, CSS3, and Vanilla JavaScr
 
 ## Screenshots
 
-| Alternate / Night Condition | Invalid City Handling |
+| Live City Forecast | Invalid City Handling |
 | :---: | :---: |
-| <!-- PASTE ALTERNATE WEATHER SCREENSHOT HERE --> | <!-- PASTE ERROR STATE SCREENSHOT HERE --> |
+| <img width="1572" height="966" alt="Screenshot 2026-12-20 233540" src="https://github.com/user-attachments/assets/63aa50fa-116c-4b26-b68e-9340fe71d67e" />
+ | <img width="1588" height="873" alt="Screenshot 2026-12-20 233731" src="https://github.com/user-attachments/assets/b028607b-ddf2-4554-a434-f30597debcb3" />
+ |
 
 <details>
 <summary>View Mobile Responsive Layout</summary>
 <br />
 <p align="center">
-  <!-- PASTE MOBILE SCREENSHOT HERE -->
+  <img width="493" height="917" alt="Screenshot 2026-12-20 233858" src="https://github.com/user-attachments/assets/509bd9e4-48c0-4b10-9280-2047734e2878" />
 </p>
 </details>
 
@@ -52,7 +55,7 @@ No build tools or backend server are required.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/skycast-weather-app.git](https://github.com/YOUR-USERNAME/skycast-weather-app.git)
+   git clone [https://github.com/YOUR-USERNAME/skycast-weather-app.git]
    cd skycast-weather-app
    ```
 

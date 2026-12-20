@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyCast</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="img/icon1.png" type="image/x-icon" />
+</head>
+<body>
+  <div class="header">
+    <img src="img/icon.png" class="logo" alt="Logo" />
+    <h1 class="app-name">SkyCast</h1>
+  </div>
+
+  <div class="card">
+    <div class="datetime"></div>
+    <div class="search">
+      <input type="text" placeholder="Enter City Name" spellcheck="false" />
+      <button><img src="img/search.png" alt="Search" /></button>
+    </div>
+    <div class="error">
+      <p>Invalid city name.</p>
+    </div>
+    <div class="weather">
+      <img src="img/01d.png" class="weather-icon" alt="Weather Icon" />
+      <h1 class="temp">22°C <span class="condition">Clear</span></h1>
+      <h2 class="city">New York</h2>
+      <div class="details">
+        <div class="col">
+          <img src="img/humidity.png" alt="Humidity" />
+          <div>
+            <p class="humidity">50%</p>
+            <p>Humidity</p>
+          </div>
+        </div>
+        <div class="col">
+          <img src="img/wind.png" alt="Wind Speed" />
+          <div>
+            <p class="wind">15 km/h</p>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
